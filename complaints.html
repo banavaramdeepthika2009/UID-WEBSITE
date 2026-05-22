@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f2f2f2;
+            text-align:center;
+        }
+
+        /* Top bar */
+        nav{
+            background:#c2185b;
+            color:white;
+            padding:18px;
+            font-size:22px;
+            text-align:left;
+        }
+
+        /* Image */
+        img{
+            margin-top:40px;
+            max-width:80%;
+            height:auto;
+        }
+
+        /* Message */
+        #msg{
+            margin-top:20px;
+            font-size:18px;
+            color:#555;
+        }
+
+        /* Complaint count */
+        #com{
+            font-size:22px;
+            font-weight:bold;
+            margin-top:10px;
+        }
+
+        /* Button */
+        button{
+            margin-top:20px;
+            padding:12px 20px;
+            border:none;
+            background:#c2185b;
+            color:white;
+            border-radius:25px;
+            font-size:16px;
+            cursor:pointer;
+        }
+    </style>
+    </head>
+    <body>
+
+        <nav>Complaints page</nav>
+
+        <img src="image.jpeg" height="500px" width="auto">
+
+        <p>Complaints:</p>
+        <p id="com">0</p>
+
+        <button onclick="complaint()">Add Complaint</button>
+
+        <script>
+            function complaint(){
+                let user = prompt("Add complaint:");
+                
+                if(user !== "" && user !== null){
+                    let result = document.getElementById("com");
+                    let count = parseInt(result.innerText);
+                    count++;
+                    result.innerText = count;
+                }
+            }
+        </script>
+
+    </body>
+</html>

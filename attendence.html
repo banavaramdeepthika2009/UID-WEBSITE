@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.container{
+    width:auto;
+    height:100px;
+    padding:10px;
+}
+
+/* simple header */
+nav{
+    background:#c2185b;
+    color:white;
+    padding:15px;
+    font-size:20px;
+}
+
+/* iframe styling */
+iframe{
+    width:100%;
+    height:400px;
+    border:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>Attendance Percentage</nav>
+
+<div class="container">
+    <select onchange="loadPage(this.value)">
+        <option value="">Select Semester</option>
+        <option value="percentage.html">2025-2026 Even Sem</option>
+        <option >2026-2027 Odd Sem</option>
+        <option >2027-2028 Even Sem</option>
+        <option >2028-2029 Odd Sem</option>
+    </select>
+</div>
+
+<div class="con">
+    <iframe name="frame"></iframe>
+</div>
+
+<script>
+function loadPage(page){
+    document.querySelector("iframe").src = page;
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#eeeeee;
+        }
+
+        /* Header */
+        nav{
+            background:#c2185b;
+            color:white;
+            padding:18px;
+            font-size:22px;
+        }
+
+        /* Back arrow using CSS */
+        nav::before{
+            content:"← ";
+            font-size:24px;
+            margin-right:10px;
+        }
+
+        /* Center content */
+        .container{
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            height:80vh;
+            text-align:center;
+        }
+        .image{
+            justify-content: center;
+            align-items: center;
+            padding-left: 500px;
+        }
+        h4{
+            padding-left: 580px;
+        }
+
+        img{
+            width:280px;
+            max-width:90%;
+            justify-content: center;
+            align-items: center;
+            
+        }
+
+        h4{
+            margin-top:20px;
+            color:#444;
+            font-weight:normal;
+        }
+    </style>
+</head>
+<html>
+    <body>
+        <nav>Notifications</nav>
+        <div class="image">
+            <img src="image.jpeg" height="500px" width="auto">
+
+        </div>
+        
+        <h4>No Notifications yet</h4>
+    </body>
+</html>
